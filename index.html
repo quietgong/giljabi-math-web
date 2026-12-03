@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <base href="/giljabi-math-web/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="중학 수학 혼자 공부 앱 길잡이 수학">
+  <!-- 아이폰에서 '홈 화면에 추가'하면 주소창 없이 앱처럼 열린다 -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="길잡이 수학">
+  <meta name="theme-color" content="#F6F8FC">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <title>길잡이 수학</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; height: 100%; background: #F6F8FC; }
+    #loading { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      font-family: -apple-system, 'Apple SD Gothic Neo', sans-serif; color: #5A6783; font-size: 15px; gap: 14px; }
+    #loading b { color: #2B59D9; font-size: 22px; }
+  </style>
+</head>
+<body>
+  <div id="loading"><b>길잡이 수학</b>불러오는 중…</div>
+  <script>
+    window.addEventListener('flutter-first-frame', () => document.getElementById('loading')?.remove());
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
