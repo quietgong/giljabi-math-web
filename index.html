@@ -16,14 +16,15 @@
   <title>길잡이 수학</title>
   <link rel="manifest" href="manifest.json">
   <style>
-    html, body { margin: 0; height: 100%; background: #F6F8FC; }
+    html, body { margin: 0; height: 100%; background: #2B59D9; }
+    /* 앱 안의 시작 화면(splash.dart)과 같은 모습 */
     #loading { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
-      font-family: -apple-system, 'Apple SD Gothic Neo', sans-serif; color: #5A6783; font-size: 15px; gap: 14px; }
-    #loading b { color: #2B59D9; font-size: 22px; }
+      font-family: -apple-system, 'Apple SD Gothic Neo', sans-serif; color: rgba(255,255,255,.8); font-size: 15px; gap: 12px; }
+    #loading b { color: #fff; font-size: 34px; font-weight: 800; }
   </style>
 </head>
 <body>
-  <div id="loading"><b>길잡이 수학</b>불러오는 중…</div>
+  <div id="loading"><b>길잡이 수학</b>막히면 답 대신 길을 알려 줘요</div>
   <script>
     window.addEventListener('flutter-first-frame', () => document.getElementById('loading')?.remove());
   </script>
