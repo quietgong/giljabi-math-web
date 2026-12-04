@@ -3,11 +3,11 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"flutter_bootstrap.js": "a1ec6abdc0b9762d79fa842c1f9ec825",
+const RESOURCES = {"flutter_bootstrap.js": "9f9b96cacd23ea13436e5b3e8b2d216f",
 "version.json": "ee1a904cc818561585181897377c497d",
 "index.html": "6634401424039e893f8379a0c7779614",
 "/": "6634401424039e893f8379a0c7779614",
-"main.dart.js": "a0eec8f00e5fe56735e8b71d20dac660",
+"main.dart.js": "0f041d8e1c6f3da1b6aa2feecd5f974d",
 "flutter.js": "24bc71911b75b5f8135c949e27a2984e",
 "favicon.png": "f4b6e77b6c77713fddc2882c82283e17",
 "icons/apple-touch-icon.png": "6e1a5c3e5693c41581c4925ed6e51303",
@@ -23,7 +23,7 @@ const RESOURCES = {"flutter_bootstrap.js": "a1ec6abdc0b9762d79fa842c1f9ec825",
 "assets/shaders/ink_sparkle.frag": "ecc85a2e95f5e9f53123dcaf8cb9b6ce",
 "assets/shaders/stretch_effect.frag": "40d68efbbf360632f614c731219e95f0",
 "assets/AssetManifest.bin": "ee8658cb68b60dd7d2dd0dcdd18cc0ea",
-"assets/fonts/MaterialIcons-Regular.otf": "e67191de0647413eb45b52ab6e350fb9",
+"assets/fonts/MaterialIcons-Regular.otf": "6f2a167010cb4c503ba1f5673b4b2199",
 "assets/assets/media/m1-1-2.4a.mp4": "23624e75440502d8462726ebee55f3e2",
 "canvaskit/skwasm.js": "8060d46e9a4901ca9991edd3a26be4f0",
 "canvaskit/skwasm_heavy.js": "740d43a6b8240ef9e23eed8c48840da4",
